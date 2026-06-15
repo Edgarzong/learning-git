@@ -1,2 +1,10 @@
-# learning-git
-Notes, exercises and experiments while learning Git and GitHub.
+# Learning Git
+
+This repository contains my notes, exercises and experiments while learning Git and GitHub.
+
+## Goals
+
+- Learn Git fundamentals
+- Understand commits and branches
+- Practice GitHub workflows
+- Build good version control habits
