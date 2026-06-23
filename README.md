@@ -6,7 +6,7 @@ This repository contains my notes, exercises and experiments while learning Git 
 
 - Learn Git fundamentals
 - Understand commits and branches
-- Practice GitHub workflows
+- Practice GitHub workflows and merge conflicts
 - Build good version control habits
 
 ## Branch Experiments
