@@ -12,3 +12,7 @@ This repository contains my notes, exercises and experiments while learning Git 
 ## Branch Experiments
 
 This section was created in the git-experiments branch.
+
+## Commands
+
+Learning Git with ChatGPT 🚀
