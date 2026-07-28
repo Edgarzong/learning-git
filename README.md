@@ -12,3 +12,12 @@ This repository contains my notes, exercises and experiments while learning Git 
 ## Branch Experiments
 
 This section was created in the git-experiments branch.
+
+## Collaborative Development Exercise
+
+This change simulates a contribution from a second developer working on the same repository.
+
+Purpose:
+- Practice collaborative workflows.
+- Understand push, fetch and pull operations.
+- Prepare for merge conflict scenarios.
