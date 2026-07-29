@@ -16,3 +16,12 @@ This section was created in the git-experiments branch.
 ## Commands
 
 Learning Git with ChatGPT 🚀
+
+## Collaborative Development Exercise
+
+This change simulates a contribution from a second developer working on the same repository.
+
+Purpose:
+- Practice collaborative workflows.
+- Understand push, fetch and pull operations.
+- Prepare for merge conflict scenarios.
