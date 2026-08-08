@@ -25,3 +25,7 @@ Purpose:
 - Practice collaborative workflows.
 - Understand push, fetch and pull operations.
 - Prepare for merge conflict scenarios.
+
+## Repository Workflow
+
+This repository documents practical exercises for learning Git and GitHub workflows.
